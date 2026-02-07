@@ -1,0 +1,42 @@
+.product-page {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+/* Category Buttons */
+.category-buttons button {
+  margin: 5px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+/* Product Grid */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Product Item */
+.product-item {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+/* Image */
+.product-item img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+}
+
+/* Add to Cart Button */
+.details button {
+  margin-top: 10px;
+  padding: 8px;
+  width: 100%;
+  cursor: pointer;
+}
